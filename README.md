@@ -70,8 +70,8 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/7huannn/uitgo_monorepo">uitgo_monorepo</a></h3>
-      <p>Cloud-native ride-hailing platform monorepo built with Go, Flutter, Kubernetes, GitOps, and full observability.</p>
+      <h3><a href="https://github.com/7huannn/Cloud-Native-Ride-Hailing-Platform">Cloud-Native Ride-Hailing Platform</a></h3>
+      <p>Cloud-native ride-hailing platform architecture with backend services, orchestration, and operational workflows.</p>
       <p>
         <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
         <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
@@ -89,19 +89,19 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/7huannn/brent-oil-geopolitical-forecast">Brent Oil Geopolitical Forecast</a></h3>
-      <p>Forecasting Brent oil price movements by modeling the impact of geopolitical signals.</p>
+      <h3><a href="https://github.com/7huannn/autonomous-driving">autonomous-driving</a></h3>
+      <p>Autonomous driving experiments covering perception, planning, and model-driven decision pipelines.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/Forecasting-7c3aed?style=flat-square" alt="Forecasting" />
+        <img src="https://img.shields.io/badge/Autonomous%20Driving-0f172a?style=flat-square" alt="Autonomous Driving" />
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/7huannn/se_fe">SE FE</a></h3>
-      <p>Frontend implementation work built with JavaScript, focused on shipping clear and usable interfaces.</p>
+      <h3><a href="https://github.com/7huannn/web-3d-parkour-editor">web-3d-parkour-editor</a></h3>
+      <p>Web-based 3D parkour editor focused on interactive level design and in-browser editing workflows.</p>
       <p>
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/UI-0f766e?style=flat-square" alt="UI" />
+        <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
       </p>
     </td>
   </tr>
@@ -111,14 +111,14 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=7huannn&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&hide=stars&rank_icon=percentile" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=7huannn&show_icons=true&theme=swift&hide_border=true&count_private=true&hide=stars&rank_icon=percentile" />
-    <img alt="7huannn GitHub stats" src="https://github-readme-stats.vercel.app/api?username=7huannn&show_icons=true&theme=swift&hide_border=true&count_private=true&hide=stars&rank_icon=percentile" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=7huannn&show_icons=true&theme=github_dark&hide_border=true&count_private=true&hide=stars&rank_icon=percentile&cache_seconds=1800" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=7huannn&show_icons=true&theme=default&hide_border=true&count_private=true&hide=stars&rank_icon=percentile&cache_seconds=1800" />
+    <img height="170" alt="7huannn GitHub stats" src="https://github-readme-stats.vercel.app/api?username=7huannn&show_icons=true&theme=default&hide_border=true&count_private=true&hide=stars&rank_icon=percentile&cache_seconds=1800" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=7huannn&layout=compact&theme=tokyonight&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=7huannn&layout=compact&theme=swift&hide_border=true" />
-    <img alt="7huannn Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=7huannn&layout=compact&theme=swift&hide_border=true" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=7huannn&layout=compact&theme=github_dark&hide_border=true&cache_seconds=1800" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=7huannn&layout=compact&theme=default&hide_border=true&cache_seconds=1800" />
+    <img height="170" alt="7huannn Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=7huannn&layout=compact&theme=default&hide_border=true&cache_seconds=1800" />
   </picture>
 </p>
 
