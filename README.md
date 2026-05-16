@@ -111,14 +111,14 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=7huannn&show_icons=true&theme=github_dark&hide_border=true&count_private=true&hide=stars&rank_icon=percentile&cache_seconds=1800" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=7huannn&show_icons=true&theme=default&hide_border=true&count_private=true&hide=stars&rank_icon=percentile&cache_seconds=1800" />
-    <img height="170" alt="7huannn GitHub stats" src="https://github-readme-stats.vercel.app/api?username=7huannn&show_icons=true&theme=default&hide_border=true&count_private=true&hide=stars&rank_icon=percentile&cache_seconds=1800" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=7huannn&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=7huannn&theme=github" />
+    <img height="170" alt="7huannn GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=7huannn&theme=github" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=7huannn&layout=compact&theme=github_dark&hide_border=true&cache_seconds=1800" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=7huannn&layout=compact&theme=default&hide_border=true&cache_seconds=1800" />
-    <img height="170" alt="7huannn Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=7huannn&layout=compact&theme=default&hide_border=true&cache_seconds=1800" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=7huannn&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=7huannn&theme=github" />
+    <img height="170" alt="7huannn Top Languages" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=7huannn&theme=github" />
   </picture>
 </p>
 
