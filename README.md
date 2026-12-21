@@ -79,7 +79,7 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/7huannn/Zero-Retraining-Few-Shot-Object-Detection-for-Real-Time-Aerial-Vision">Zero-Retraining Few-Shot Object Detection</a></h3>
+      <h3><a href="https://github.com/7huannn/Zero-Retraining-Few-Shot-Object-Detection-Aerial-Vision">Zero-Retraining Few-Shot Object Detection</a></h3>
       <p>Real-time aerial vision work focused on few-shot detection without retraining-heavy workflows.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
